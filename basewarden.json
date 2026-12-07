@@ -1,0 +1,15 @@
+{
+  "project": "nuclei-templates",
+  "github": "poslogica/nuclei-templates",
+  "forkRoot": "..",
+  "patchWindow": "iso-week",
+  "uses": {
+    "alpine": {}
+  },
+  "baseArgs": {
+    "ALPINE_BASE": "basewarden-alpine:basewarden"
+  },
+  "images": [
+    {"Name": "nuclei-templates", "Dockerfile": "Dockerfile", "Tag": "nuclei-templates:basewarden", "Context": "."}
+  ]
+}
